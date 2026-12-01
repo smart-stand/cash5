@@ -324,34 +324,3 @@ button:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 3px;
 }
-
-
-/* =========================================
-   BANK CARD
-========================================= */
-
-.bank .pay-icon {
-    background: linear-gradient(135deg, #c42335, #6e0f1a);
-}
-
-.pay-main.static:hover,
-.pay-main.static:active {
-    background: transparent;
-}
-
-.copy-number {
-    flex: 1;
-    min-width: 0;
-}
-
-.copy-value.text {
-    font-size: 15px;
-    font-weight: 600;
-    letter-spacing: 0;
-    line-height: 1.35;
-    text-align: right;
-}
-
-.bank .copy-row + .copy-row {
-    border-top: 1px solid var(--line);
-}
